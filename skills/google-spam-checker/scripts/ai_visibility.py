@@ -50,7 +50,7 @@ def check(key, query, brand, mode, region, timeout=120):
                        "include": ["citations"]}).encode()
     req = urllib.request.Request(API.rstrip("/") + "/v1/check", data=body, method="POST", headers={
         "Authorization": f"Bearer {key}", "Content-Type": "application/json",
-        "User-Agent": "google-spam-checker/1.0 (+https://github.com/nikhonit/google-spam-checker)"})
+        "User-Agent": "google-spam-checker/1.0 (+https://github.com/mentionsapi/google-spam-checker)"})
     for attempt in range(3):
         try:
             with urllib.request.urlopen(req, timeout=timeout) as r:

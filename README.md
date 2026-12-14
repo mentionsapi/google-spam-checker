@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nikhonit/google-spam-checker/stargazers"><img src="https://img.shields.io/github/stars/nikhonit/google-spam-checker?style=flat-square&labelColor=121212&color=d7f75b" alt="GitHub stars"></a>
+  <a href="https://github.com/mentionsapi/google-spam-checker/stargazers"><img src="https://img.shields.io/github/stars/mentionsapi/google-spam-checker?style=flat-square&labelColor=121212&color=d7f75b" alt="GitHub stars"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-f5f5f0?style=flat-square&labelColor=121212" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/python-3.8%2B%20%C2%B7%20zero%20deps-f5f5f0?style=flat-square&labelColor=121212" alt="Python 3.8+, zero dependencies">
   <img src="https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Cursor%20%C2%B7%20Claude.ai-f5f5f0?style=flat-square&labelColor=121212" alt="Works with Claude Code, Codex, Cursor, Claude.ai">
@@ -18,7 +18,7 @@
 </p>
 
 ```bash
-npx skills add nikhonit/google-spam-checker
+npx skills add mentionsapi/google-spam-checker
 ```
 
 <p align="center">Then ask your agent: <b>"Check example.com for Google spam update risk."</b></p>
@@ -55,17 +55,17 @@ planted spam patterns.
 
 **Any agent (Claude Code, Codex, Cursor, OpenCode, ...)**
 ```bash
-npx skills add nikhonit/google-spam-checker
+npx skills add mentionsapi/google-spam-checker
 ```
 
 **Claude Code plugin marketplace**
 ```
-/plugin marketplace add nikhonit/google-spam-checker
-/plugin install google-spam-checker@nikhonit
+/plugin marketplace add mentionsapi/google-spam-checker
+/plugin install google-spam-checker@mentionsapi
 ```
 
 **Claude.ai / Claude Desktop**
-Download [google-spam-checker.zip](https://github.com/nikhonit/google-spam-checker/raw/main/dist/google-spam-checker.zip),
+Download [google-spam-checker.zip](https://github.com/mentionsapi/google-spam-checker/raw/main/dist/google-spam-checker.zip),
 then go to Settings → Capabilities → Skills → Upload skill.
 
 ## Use it

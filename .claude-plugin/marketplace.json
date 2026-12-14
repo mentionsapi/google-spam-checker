@@ -1,10 +1,10 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
-  "name": "nikhonit",
+  "name": "mentionsapi",
   "description": "SEO and AI-search skills by Nikhil Kumar",
   "owner": {
     "name": "Nikhil Kumar",
-    "url": "https://github.com/nikhonit"
+    "url": "https://github.com/mentionsapi"
   },
   "plugins": [
     {
@@ -16,8 +16,8 @@
         "name": "Nikhil Kumar",
         "url": "https://github.com/nikhonit"
       },
-      "homepage": "https://github.com/nikhonit/google-spam-checker",
-      "repository": "https://github.com/nikhonit/google-spam-checker",
+      "homepage": "https://github.com/mentionsapi/google-spam-checker",
+      "repository": "https://github.com/mentionsapi/google-spam-checker",
       "license": "MIT",
       "keywords": [
         "seo",
